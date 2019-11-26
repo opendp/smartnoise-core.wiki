@@ -15,7 +15,7 @@ Create an augmented analysis with additional nodes, based on constraints provide
 Compute sensitivity for all calculable nodes, under the privacy definition.  
 `compute_sensitivity: Analysis, Release -> Result<Sensitivities, Error>`  
 TODO: This may be called many times, and may not be efficient  
-TODO: This cannot handle mechanisms that need more nuanced sensitivities  
+TODO: This cannot handle mechanisms with data-dependent sensitivities, may need auxiliary metadata  
 
 
 Map from an accuracy to the privacy unit of the analysis.  
