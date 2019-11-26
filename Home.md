@@ -4,7 +4,7 @@ Check if analysis is properly formatted.
 `validate_analysis: Analysis -> Result<None, Error>`  
 
 Return privacy usage for each dataset.  
-`compute_epsilon: Analysis, Release -> Result<Expenditures, Error>`  
+`compute_privacy: Analysis, Release -> Result<Expenditures, Error>`  
 
 Combine relevant protobufs to make a user-friendly json report.  
 `generate_report: Analysis, Release -> Result<Report, Error>`  
